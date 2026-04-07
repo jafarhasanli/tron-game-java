@@ -1,0 +1,19 @@
+# NetBeans / Java build output
+build/
+dist/
+
+# Java compiled files
+*.class
+*.jar
+*.war
+*.ear
+
+# Runtime database
+*.db
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
